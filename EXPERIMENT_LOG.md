@@ -76,3 +76,23 @@ The test set will remain untouched during model development.
 - Conclusion: Removing features reduced KNN performance.
 - All 13 transformed features retained for initial model comparison.
 - Holdout test data was not used.
+
+## Initial Machine Learning Model Comparison
+
+- Validation: 5-fold StratifiedGroupKFold.
+- Six classifiers and one baseline evaluated.
+- Baseline accuracy: 0.8433.
+- Baseline F1: 0.0000.
+- KNN F1: 0.8220.
+- Random Forest F1: 0.8057.
+- Decision Tree F1: 0.7711.
+- SVM F1: 0.5883.
+- Logistic Regression F1: 0.5795.
+- Naive Bayes F1: 0.4994.
+- Best initial model by F1: KNN.
+- Best ROC-AUC: Random Forest (0.9785).
+- Highest recall: Naive Bayes (0.9188).
+- Decision Tree and Random Forest showed substantial
+  training-validation performance gaps.
+- Further hyperparameter tuning is required.
+- Holdout test data was not used.
