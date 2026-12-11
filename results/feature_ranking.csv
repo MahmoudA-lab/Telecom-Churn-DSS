@@ -1,0 +1,14 @@
+feature,score,selected
+categorical__complains_1,1017.7607475023406,True
+categorical__complains_0,1017.7607475023397,True
+numeric__frequency_of_use,251.559489994978,True
+numeric__seconds_of_use,245.19459238900845,True
+numeric__customer_value,234.00508646496584,True
+numeric__distinct_called_numbers,212.89881540261229,True
+numeric__frequency_of_sms,130.6435413474039,True
+numeric__charge_amount,105.37528494451037,True
+categorical__tariff_plan_1,27.74698427382184,True
+categorical__tariff_plan_2,27.746984273820825,True
+numeric__subscription_length,6.491835872343361,True
+numeric__call_failure,0.5751577662595992,True
+numeric__age,0.14212326546086018,True

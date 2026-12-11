@@ -59,3 +59,20 @@ The test set will remain untouched during model development.
 - Potential outliers retained because they may represent valid customer behavior.
 - Preprocessing inspected using training data only.
 - Holdout test set remains untouched.
+
+## Feature Selection Experiment
+
+- Method: SelectKBest with ANOVA F-test.
+- Model: KNN with 5 neighbors.
+- Validation: 5-fold StratifiedGroupKFold.
+- Feature counts tested: 5, 8, 10 and all 13.
+- F1 with 5 features: 0.689568.
+- F1 with 8 features: 0.724771.
+- F1 with 10 features: 0.725673.
+- F1 with all features: 0.822004.
+- Best accuracy: 0.945549.
+- Best ROC-AUC: 0.962266.
+- Strongest univariate feature: Customer complaints.
+- Conclusion: Removing features reduced KNN performance.
+- All 13 transformed features retained for initial model comparison.
+- Holdout test data was not used.
