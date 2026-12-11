@@ -42,3 +42,20 @@ Identical input records are kept within the same split.
 The original dataset is preserved.
 Age group and status are provisionally excluded.
 The test set will remain untouched during model development.
+
+## Data Preprocessing
+
+- Training records: 2515
+- Original selected input features: 11
+- Numerical features: 9
+- Categorical features: 2
+- Missing values: 0
+- Transformed features: 13
+- Numerical imputation: Median
+- Categorical imputation: Most frequent
+- Categorical encoding: OneHotEncoder
+- Feature scaling: StandardScaler
+- Outlier detection: IQR method
+- Potential outliers retained because they may represent valid customer behavior.
+- Preprocessing inspected using training data only.
+- Holdout test set remains untouched.
