@@ -290,3 +290,25 @@ Holdout test data was not used.
 
 The churn score is not a calibrated probability.
 The application is a research prototype.
+
+## Automated Software Testing
+
+- Testing framework: Python unittest.
+- Total automated tests: 9.
+- Passed tests: 9.
+- Failed tests: 0.
+- Execution time: 0.164 seconds.
+
+All automated tests completed successfully.
+
+Verified components:
+- Fixed dataset splitting.
+- Group separation.
+- Data preprocessing.
+- Missing value handling.
+- KNN from scratch implementation.
+- Decision threshold and error cost.
+- Trained model loading.
+- Low-risk customer prediction.
+- High-risk customer prediction.
+
