@@ -121,3 +121,35 @@ The test set will remain untouched during model development.
 
 All experiments used fixed group-aware cross-validation.
 Holdout test data was not used.
+
+## Hyperparameter Tuning
+
+- Method: GridSearchCV.
+- Cross-validation: 5-fold StratifiedGroupKFold.
+- Total parameter combinations: 69.
+- Total cross-validation fits: 345.
+
+### Tuned Model Results
+
+- KNN F1: 0.8452.
+- SVM F1: 0.8378.
+- Random Forest F1: 0.8057.
+- Decision Tree F1: 0.7920.
+- Logistic Regression F1: 0.6011.
+- Naive Bayes F1: 0.4994.
+
+### Best KNN Parameters
+
+- Neighbors: 7.
+- Distance: Manhattan.
+- Weights: distance.
+
+### Observations
+
+- KNN achieved the highest validation F1.
+- SVM achieved the largest improvement after tuning.
+- Random Forest achieved the highest ROC-AUC.
+- SVM showed a smaller training-validation gap.
+- Logistic Regression produced a FutureWarning
+  regarding parameter C, but completed successfully.
+- Holdout test data was not used.

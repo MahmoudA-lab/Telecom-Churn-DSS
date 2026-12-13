@@ -1,0 +1,29 @@
+{
+    "KNN": {
+        "classifier__n_neighbors": 7,
+        "classifier__p": 1,
+        "classifier__weights": "distance"
+    },
+    "Naive Bayes": {
+        "classifier__var_smoothing": 1e-11
+    },
+    "Decision Tree": {
+        "classifier__class_weight": "balanced",
+        "classifier__max_depth": null,
+        "classifier__min_samples_leaf": 1
+    },
+    "Random Forest": {
+        "classifier__max_depth": null,
+        "classifier__min_samples_leaf": 1,
+        "classifier__n_estimators": 100
+    },
+    "Logistic Regression": {
+        "classifier__C": 10,
+        "classifier__class_weight": "balanced"
+    },
+    "SVM": {
+        "classifier__C": 100,
+        "classifier__class_weight": null,
+        "classifier__gamma": "scale"
+    }
+}
