@@ -191,3 +191,36 @@ The model was selected based on minimum validation
 decision cost rather than maximum accuracy alone.
 
 Holdout test data was not used.
+
+## Robustness Testing
+
+- Selected model: Random Forest.
+- Fixed decision threshold: 0.23.
+- Evaluation: 5-fold group-aware cross-validation.
+- Clean data F1: 0.8212.
+- Clean data recall: 0.9442.
+- Clean data cost: 250.
+
+### Missing Values
+- Missing 5% F1: 0.7803.
+- Missing 10% F1: 0.7613.
+- Missing 20% F1: 0.7088.
+
+### Noise
+- Noise 5% F1: 0.7948.
+- Noise 10% F1: 0.7619.
+- Noise 20% F1: 0.7168.
+
+### Distribution Shift
+- F1: 0.8387.
+- Recall: 0.9569.
+- Churn rate increased from 15.67% to 22.15%.
+- Decision cost increased to 301.
+
+### Conclusion
+The model showed sensitivity to missing information
+and noisy inputs. Distribution changes affected
+both evaluation metrics and decision costs.
+
+Clean data results matched threshold optimization.
+Holdout test data was not used.
