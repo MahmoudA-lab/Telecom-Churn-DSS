@@ -153,3 +153,41 @@ Holdout test data was not used.
 - Logistic Regression produced a FutureWarning
   regarding parameter C, but completed successfully.
 - Holdout test data was not used.
+
+## Decision Threshold Optimization
+
+- False negative cost: 5 units.
+- False positive cost: 1 unit.
+- Cost assumptions are hypothetical.
+- Optimization used out-of-fold validation predictions.
+
+### Optimized Model Costs
+
+- KNN: 264.
+- SVM: 259.
+- Random Forest: 250.
+
+### Selected Model
+
+- Model: Random Forest.
+- Number of estimators: 100.
+- Maximum depth: Unlimited.
+- Minimum samples per leaf: 1.
+- Decision threshold: 0.23.
+- Accuracy: 0.9356.
+- Precision: 0.7266.
+- Recall: 0.9442.
+- F1 Score: 0.8212.
+- ROC-AUC: 0.9783.
+- True negatives: 1981.
+- False positives: 140.
+- False negatives: 22.
+- True positives: 372.
+- Cost before optimization: 511.
+- Cost after optimization: 250.
+- Cost reduction: 51.08 percent.
+
+The model was selected based on minimum validation
+decision cost rather than maximum accuracy alone.
+
+Holdout test data was not used.

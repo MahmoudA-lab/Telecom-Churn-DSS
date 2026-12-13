@@ -1,0 +1,12 @@
+{
+    "model": "Random Forest",
+    "threshold": 0.23,
+    "score_type": "uncalibrated_probability",
+    "fn_cost": 5,
+    "fp_cost": 1,
+    "parameters": {
+        "classifier__max_depth": null,
+        "classifier__min_samples_leaf": 1,
+        "classifier__n_estimators": 100
+    }
+}
