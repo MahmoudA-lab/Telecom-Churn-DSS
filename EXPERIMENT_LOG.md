@@ -224,3 +224,42 @@ both evaluation metrics and decision costs.
 
 Clean data results matched threshold optimization.
 Holdout test data was not used.
+
+## Final Holdout Evaluation
+
+- Selected model: Random Forest.
+- Training records: 2515.
+- Unseen testing records: 635.
+- Input features: 11.
+- Number of trees: 100.
+- Decision threshold: 0.23.
+- Overlapping feature groups: 0.
+
+### Final Performance
+
+- Accuracy: 0.9543.
+- Precision: 0.7812.
+- Recall: 0.9901.
+- F1 Score: 0.8734.
+- ROC-AUC: 0.9894.
+
+### Confusion Matrix
+
+- True negatives: 506.
+- False positives: 28.
+- False negatives: 1.
+- True positives: 100.
+
+### Decision Cost
+
+- Baseline cost: 505.
+- Default Random Forest cost: 129.
+- Optimized Random Forest cost: 33.
+- Cost reduction compared to default: 74.42 percent.
+
+### Model Deployment
+
+- Final model saved to models/final_model.joblib.
+- Model serialization test: PASSED.
+- Preprocessing pipeline included in the saved artifact.
+- No further tuning was performed on holdout data.
