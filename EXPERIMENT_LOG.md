@@ -263,3 +263,30 @@ Holdout test data was not used.
 - Model serialization test: PASSED.
 - Preprocessing pipeline included in the saved artifact.
 - No further tuning was performed on holdout data.
+
+## Streamlit Decision Support Application
+
+- Developed a functional five-page Streamlit application.
+- Added a custom dark theme and interactive visualizations.
+- Integrated the trained Random Forest model.
+- Used the fixed decision threshold of 0.23.
+- Displayed final holdout evaluation metrics.
+- Added manual customer prediction.
+- Added customer retention recommendations.
+- Added CSV prediction export.
+- Added model comparison and scientific experiment pages.
+- Added dataset analysis and research limitations.
+
+### Application Testing
+
+- Model loading: PASSED.
+- Dashboard: PASSED.
+- Low-risk prediction: PASSED (score 0.13).
+- High-risk prediction: PASSED (score 0.96).
+- CSV export: PASSED.
+- Model comparison tabs: PASSED.
+- Feature selection display: PASSED.
+- Dataset analysis: PASSED.
+
+The churn score is not a calibrated probability.
+The application is a research prototype.
