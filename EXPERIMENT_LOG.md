@@ -96,3 +96,28 @@ The test set will remain untouched during model development.
   training-validation performance gaps.
 - Further hyperparameter tuning is required.
 - Holdout test data was not used.
+
+## Controlled Experiments
+
+### Feature Scaling
+- KNN without scaling F1: 0.4620.
+- KNN with scaling F1: 0.8220.
+- SVM without scaling F1: 0.0000.
+- SVM with scaling F1: 0.5883.
+- Scaling substantially improved both models.
+
+### KNN Complexity
+- K=1 showed overfitting.
+- K=3 achieved the highest validation F1: 0.8224.
+- K=5 achieved a similar validation F1: 0.8220.
+- K=101 and K=201 showed severe underfitting.
+
+### Decision Tree Complexity
+- Shallow trees showed underfitting.
+- Best tested maximum depth: 12.
+- Best validation F1: 0.7852.
+- Unlimited depth showed overfitting.
+- Unlimited depth training-validation F1 gap: 0.1930.
+
+All experiments used fixed group-aware cross-validation.
+Holdout test data was not used.
